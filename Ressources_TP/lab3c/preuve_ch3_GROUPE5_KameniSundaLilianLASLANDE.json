@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "chapitre": 3,
+  "equipe": "GROUPE5",
+  "membre": "Kameni Sunda Lilian LASLANDE",
+  "date_utc": "2026-12-15T16:00:25+00:00",
+  "parametres": {
+    "timeout_s": 1,
+    "delai_serveur_s": 2,
+    "montant": 4000
+  },
+  "parametres_chapitre": {
+    "echecs_avant_succes": 2,
+    "seuil_disjoncteur": 3,
+    "messages": 3
+  },
+  "mesures": {
+    "duree_consommation_s": 6.38,
+    "latence_publication_ms_moy": 1.71
+  },
+  "resultats": {
+    "redistribution_ok": true,
+    "idempotence_consommateur_ok": true,
+    "doublon_sans_idempotence_ok": true,
+    "reessais_ok": true,
+    "reessais_abandon_ok": true,
+    "disjoncteur_ouvre_ok": true,
+    "disjoncteur_rapide_ok": true,
+    "disjoncteur_reprise_ok": true
+  },
+  "git": {
+    "commits": "2",
+    "auteur": "kamenisunda"
+  },
+  "environnement": {
+    "python": "3.14.2",
+    "systeme": "Linux",
+    "hote": "357794be89"
+  },
+  "empreinte": "c3dde1208e948386d8988dadfd32528afa14b8a0de4b6616045423526931a259"
+}
